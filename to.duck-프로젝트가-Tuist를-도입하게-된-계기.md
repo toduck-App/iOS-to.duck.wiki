@@ -234,6 +234,8 @@ String으로 모든 Resource를 관리할 수 있도록, 코드가 자동으로 
 ### Graph
 - ‘tuist graph’ 명령어로 시각적으로 프로젝트 관계를 볼 수 있음
 
+<br>
+
 ---
 
 ## 배운 점
@@ -241,6 +243,8 @@ String으로 모든 Resource를 관리할 수 있도록, 코드가 자동으로 
 - xUnique, XcodeGen, Tuist 오픈소스를 알게됨
 - xcodeproj 충돌 해결방안 생각해봄
 - Tuist 특징 알게 됨
+
+<br>
 
 ---
 
